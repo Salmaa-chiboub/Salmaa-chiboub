@@ -14,12 +14,12 @@
 
 ## 🎯 About me
 
-I'm a final-year software engineering student passionate about **backend development**, **DevOps** and **applied AI**. I build secure, well-tested applications, with a focus on clean architecture (hexagonal, microservices) and automated delivery pipelines.
+Software engineering student with solid foundations in programming, backend development, API design, databases and software architecture. I build secure, well-tested applications and I am comfortable with DevOps tools and applied AI.
 
 - 💼 Two internships in backend and full stack development
 - ☁️ Oracle Cloud Infrastructure 2025 Certified Foundations Associate
-- 🔧 Currently working on: Kubernetes and CI/CD (blue-green deployment)
-- 🎓 **Looking for an end-of-studies internship (PFE) starting February 2027**, in backend, full stack or DevOps engineering
+- 🧱 Clean architecture, automated testing and CI/CD
+- 🤝 Ex-President of my school's IT Club: team coordination and training sessions
 
 ---
 
